@@ -1,10 +1,10 @@
 # Interventions requises
 
-Contrôle : **2026-12-07T00:24:50.041183+01:00** (Europe/Paris).
+Contrôle : **2026-12-07T12:37:36.951409+01:00** (Europe/Paris).
 
 ## 1. Enchères Publiques - immobilier — à vérifier
 
-Accès refusé ou différé depuis 268 passages consécutifs.
+Accès refusé ou différé depuis 269 passages consécutifs.
 
 Action : Ouvrir le lien dans le navigateur, accepter les éventuels cookies ou confirmer si une connexion est requise.
 
@@ -12,7 +12,7 @@ Lien direct : [https://encheres-publiques.com/fr/ventes/immobilier](https://ench
 
 ## 2. Patrick Barret et Associés — ventes judiciaires — à vérifier
 
-Lecture impossible ou partielle depuis 268 passages consécutifs : <urlopen error timed out>.
+Lecture impossible ou partielle depuis 269 passages consécutifs : <urlopen error timed out>.
 
 Action : Ouvrir le lien et confirmer s'il fonctionne normalement dans le navigateur.
 
@@ -20,7 +20,7 @@ Lien direct : [https://www.barret-associes.fr/ventes-aux-encheres/nos-ventes.htm
 
 ## 3. Petites Affiches - enchères immobilières — à vérifier
 
-Accès refusé ou différé depuis 268 passages consécutifs.
+Accès refusé ou différé depuis 269 passages consécutifs.
 
 Action : Ouvrir le lien dans le navigateur, accepter les éventuels cookies ou confirmer si une connexion est requise.
 
@@ -28,7 +28,7 @@ Lien direct : [https://www.petitesaffiches.fr/encheres-immobilieres/](https://ww
 
 ## 4. Référentiel — encheres-publiques.com — à vérifier
 
-9 adresse(s) du référentiel encheres-publiques.com présentent un blocage persistant. Exemple : Accès refusé ou différé depuis 158 passages consécutifs.
+9 adresse(s) du référentiel encheres-publiques.com présentent un blocage persistant. Exemple : Accès refusé ou différé depuis 159 passages consécutifs.
 
 Action : Ouvrir l'exemple, vérifier si le domaine a changé sa structure ou exige une connexion, puis transmettre la nouvelle rubrique nationale si elle existe.
 
