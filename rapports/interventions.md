@@ -1,10 +1,10 @@
 # Interventions requises
 
-Contrôle : **2026-12-20T15:38:09.130173+01:00** (Europe/Paris).
+Contrôle : **2026-12-20T21:35:08.828413+01:00** (Europe/Paris).
 
 ## 1. Avoventes - Tribunal de Saint-Etienne — à vérifier
 
-Aucune annonce détectée depuis 18 passages consécutifs alors que cette source en fournissait.
+Aucune annonce détectée depuis 19 passages consécutifs alors que cette source en fournissait.
 
 Action : Ouvrir la page et vérifier si la rubrique a changé ou si elle ne publie simplement aucune vente.
 
@@ -12,7 +12,7 @@ Lien direct : [https://avoventes.fr/recherche?display=liste&order=asc&prix_max=&
 
 ## 2. Enchères Publiques - immobilier — à vérifier
 
-Accès refusé ou différé depuis 298 passages consécutifs.
+Accès refusé ou différé depuis 299 passages consécutifs.
 
 Action : Ouvrir le lien dans le navigateur, accepter les éventuels cookies ou confirmer si une connexion est requise.
 
@@ -20,7 +20,7 @@ Lien direct : [https://encheres-publiques.com/fr/ventes/immobilier](https://ench
 
 ## 3. Patrick Barret et Associés — ventes judiciaires — à vérifier
 
-Lecture impossible ou partielle depuis 298 passages consécutifs : <urlopen error timed out>.
+Lecture impossible ou partielle depuis 299 passages consécutifs : <urlopen error timed out>.
 
 Action : Ouvrir le lien et confirmer s'il fonctionne normalement dans le navigateur.
 
@@ -28,7 +28,7 @@ Lien direct : [https://www.barret-associes.fr/ventes-aux-encheres/nos-ventes.htm
 
 ## 4. Petites Affiches - enchères immobilières — à vérifier
 
-Accès refusé ou différé depuis 298 passages consécutifs.
+Accès refusé ou différé depuis 299 passages consécutifs.
 
 Action : Ouvrir le lien dans le navigateur, accepter les éventuels cookies ou confirmer si une connexion est requise.
 
@@ -36,8 +36,16 @@ Lien direct : [https://www.petitesaffiches.fr/encheres-immobilieres/](https://ww
 
 ## 5. Référentiel — encheres-publiques.com — à vérifier
 
-9 adresse(s) du référentiel encheres-publiques.com présentent un blocage persistant. Exemple : Accès refusé ou différé depuis 184 passages consécutifs.
+9 adresse(s) du référentiel encheres-publiques.com présentent un blocage persistant. Exemple : Accès refusé ou différé depuis 185 passages consécutifs.
 
 Action : Ouvrir l'exemple, vérifier si le domaine a changé sa structure ou exige une connexion, puis transmettre la nouvelle rubrique nationale si elle existe.
 
 Lien direct : [https://encheres-publiques.com/profils/immobilier/avocat/bordeaux-33](https://encheres-publiques.com/profils/immobilier/avocat/bordeaux-33)
+
+## 6. Référentiel — lannuaire.service-public.gouv.fr — à vérifier
+
+1 adresse(s) du référentiel lannuaire.service-public.gouv.fr présentent un blocage persistant. Exemple : Aucune annonce détectée depuis 8 passages consécutifs alors que cette source en fournissait.
+
+Action : Ouvrir l'exemple, vérifier si le domaine a changé sa structure ou exige une connexion, puis transmettre la nouvelle rubrique nationale si elle existe.
+
+Lien direct : [https://lannuaire.service-public.gouv.fr/auvergne-rhone-alpes/isere/aa6b313c-a467-42d7-8cda-1a1c118a5969](https://lannuaire.service-public.gouv.fr/auvergne-rhone-alpes/isere/aa6b313c-a467-42d7-8cda-1a1c118a5969)
