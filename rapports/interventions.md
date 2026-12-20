@@ -1,227 +1,43 @@
 # Interventions requises
 
-Contrôle : **2026-12-20T09:14:19.217172+01:00** (Europe/Paris).
+Contrôle : **2026-12-20T15:38:09.130173+01:00** (Europe/Paris).
 
-## 1. Référentiel — ardeche.gouv.fr — urgente
+## 1. Avoventes - Tribunal de Saint-Etienne — à vérifier
 
-1 adresse(s) du référentiel ardeche.gouv.fr présentent un blocage persistant. Exemple : La page surveillée n'existe plus (HTTP 404).
-
-Action : Ouvrir l'exemple, vérifier si le domaine a changé sa structure ou exige une connexion, puis transmettre la nouvelle rubrique nationale si elle existe.
-
-Lien direct : [https://www.ardeche.gouv.fr/Demarches/Associations](https://www.ardeche.gouv.fr/Demarches/Associations)
-
-## 2. Référentiel — aude.gouv.fr — urgente
-
-1 adresse(s) du référentiel aude.gouv.fr présentent un blocage persistant. Exemple : La page surveillée n'existe plus (HTTP 404).
-
-Action : Ouvrir l'exemple, vérifier si le domaine a changé sa structure ou exige une connexion, puis transmettre la nouvelle rubrique nationale si elle existe.
-
-Lien direct : [https://www.aude.gouv.fr/Demarches/Associations](https://www.aude.gouv.fr/Demarches/Associations)
-
-## 3. Référentiel — cantal.gouv.fr — urgente
-
-1 adresse(s) du référentiel cantal.gouv.fr présentent un blocage persistant. Exemple : La page surveillée n'existe plus (HTTP 404).
-
-Action : Ouvrir l'exemple, vérifier si le domaine a changé sa structure ou exige une connexion, puis transmettre la nouvelle rubrique nationale si elle existe.
-
-Lien direct : [https://www.cantal.gouv.fr/Demarches/Vous-etes-une-association.-retrouvez-les-demarches-vous-concernant/Le-greffe-des-associations-situe-a-la-sous-prefecture-de-Mauriac-les-demarches](https://www.cantal.gouv.fr/Demarches/Vous-etes-une-association.-retrouvez-les-demarches-vous-concernant/Le-greffe-des-associations-situe-a-la-sous-prefecture-de-Mauriac-les-demarches)
-
-## 4. Référentiel — deux-sevres.gouv.fr — urgente
-
-1 adresse(s) du référentiel deux-sevres.gouv.fr présentent un blocage persistant. Exemple : La page surveillée n'existe plus (HTTP 404).
-
-Action : Ouvrir l'exemple, vérifier si le domaine a changé sa structure ou exige une connexion, puis transmettre la nouvelle rubrique nationale si elle existe.
-
-Lien direct : [https://www.deux-sevres.gouv.fr/Demarches/Associations](https://www.deux-sevres.gouv.fr/Demarches/Associations)
-
-## 5. Avoventes - Tribunal de Saint-Etienne — à vérifier
-
-Aucune annonce détectée depuis 17 passages consécutifs alors que cette source en fournissait.
+Aucune annonce détectée depuis 18 passages consécutifs alors que cette source en fournissait.
 
 Action : Ouvrir la page et vérifier si la rubrique a changé ou si elle ne publie simplement aucune vente.
 
 Lien direct : [https://avoventes.fr/recherche?display=liste&order=asc&prix_max=&prix_min=&sort=prix&tgis%5B%5D=133](https://avoventes.fr/recherche?display=liste&order=asc&prix_max=&prix_min=&sort=prix&tgis%5B%5D=133)
 
-## 6. Enchères Publiques - immobilier — à vérifier
+## 2. Enchères Publiques - immobilier — à vérifier
 
-Accès refusé ou différé depuis 297 passages consécutifs.
+Accès refusé ou différé depuis 298 passages consécutifs.
 
 Action : Ouvrir le lien dans le navigateur, accepter les éventuels cookies ou confirmer si une connexion est requise.
 
 Lien direct : [https://encheres-publiques.com/fr/ventes/immobilier](https://encheres-publiques.com/fr/ventes/immobilier)
 
-## 7. Patrick Barret et Associés — ventes judiciaires — à vérifier
+## 3. Patrick Barret et Associés — ventes judiciaires — à vérifier
 
-Lecture impossible ou partielle depuis 297 passages consécutifs : <urlopen error timed out>.
+Lecture impossible ou partielle depuis 298 passages consécutifs : <urlopen error timed out>.
 
 Action : Ouvrir le lien et confirmer s'il fonctionne normalement dans le navigateur.
 
 Lien direct : [https://www.barret-associes.fr/ventes-aux-encheres/nos-ventes.htm](https://www.barret-associes.fr/ventes-aux-encheres/nos-ventes.htm)
 
-## 8. Petites Affiches - enchères immobilières — à vérifier
+## 4. Petites Affiches - enchères immobilières — à vérifier
 
-Accès refusé ou différé depuis 297 passages consécutifs.
+Accès refusé ou différé depuis 298 passages consécutifs.
 
 Action : Ouvrir le lien dans le navigateur, accepter les éventuels cookies ou confirmer si une connexion est requise.
 
 Lien direct : [https://www.petitesaffiches.fr/encheres-immobilieres/](https://www.petitesaffiches.fr/encheres-immobilieres/)
 
-## 9. Référentiel — correze.gouv.fr — à vérifier
+## 5. Référentiel — encheres-publiques.com — à vérifier
 
-1 adresse(s) du référentiel correze.gouv.fr présentent un blocage persistant. Exemple : Lecture impossible ou partielle depuis 35 passages consécutifs : Remote end closed connection without response.
-
-Action : Ouvrir l'exemple, vérifier si le domaine a changé sa structure ou exige une connexion, puis transmettre la nouvelle rubrique nationale si elle existe.
-
-Lien direct : [https://www.correze.gouv.fr/Demarches/Associations-fondations-et-fonds-de-dotation/Associations](https://www.correze.gouv.fr/Demarches/Associations-fondations-et-fonds-de-dotation/Associations)
-
-## 10. Référentiel — dordogne.gouv.fr — à vérifier
-
-1 adresse(s) du référentiel dordogne.gouv.fr présentent un blocage persistant. Exemple : Lecture impossible ou partielle depuis 3 passages consécutifs : HTTP Error 503: Service Unavailable.
-
-Action : Ouvrir l'exemple, vérifier si le domaine a changé sa structure ou exige une connexion, puis transmettre la nouvelle rubrique nationale si elle existe.
-
-Lien direct : [https://www.dordogne.gouv.fr/Demarches/Demarches-associations](https://www.dordogne.gouv.fr/Demarches/Demarches-associations)
-
-## 11. Référentiel — drome.gouv.fr — à vérifier
-
-1 adresse(s) du référentiel drome.gouv.fr présentent un blocage persistant. Exemple : Lecture impossible ou partielle depuis 3 passages consécutifs : HTTP Error 503: Service Unavailable.
-
-Action : Ouvrir l'exemple, vérifier si le domaine a changé sa structure ou exige une connexion, puis transmettre la nouvelle rubrique nationale si elle existe.
-
-Lien direct : [https://www.drome.gouv.fr/Demarches/Associations/Associations](https://www.drome.gouv.fr/Demarches/Associations/Associations)
-
-## 12. Référentiel — encheres-publiques.com — à vérifier
-
-9 adresse(s) du référentiel encheres-publiques.com présentent un blocage persistant. Exemple : Accès refusé ou différé depuis 183 passages consécutifs.
+9 adresse(s) du référentiel encheres-publiques.com présentent un blocage persistant. Exemple : Accès refusé ou différé depuis 184 passages consécutifs.
 
 Action : Ouvrir l'exemple, vérifier si le domaine a changé sa structure ou exige une connexion, puis transmettre la nouvelle rubrique nationale si elle existe.
 
 Lien direct : [https://encheres-publiques.com/profils/immobilier/avocat/bordeaux-33](https://encheres-publiques.com/profils/immobilier/avocat/bordeaux-33)
-
-## 13. Référentiel — haute-marne.gouv.fr — à vérifier
-
-1 adresse(s) du référentiel haute-marne.gouv.fr présentent un blocage persistant. Exemple : Lecture impossible ou partielle depuis 35 passages consécutifs : Remote end closed connection without response.
-
-Action : Ouvrir l'exemple, vérifier si le domaine a changé sa structure ou exige une connexion, puis transmettre la nouvelle rubrique nationale si elle existe.
-
-Lien direct : [https://www.haute-marne.gouv.fr/Demarches/Associations/Association-formalites-de-declaration-a-accomplir](https://www.haute-marne.gouv.fr/Demarches/Associations/Association-formalites-de-declaration-a-accomplir)
-
-## 14. Référentiel — haute-saone.gouv.fr — à vérifier
-
-1 adresse(s) du référentiel haute-saone.gouv.fr présentent un blocage persistant. Exemple : Lecture impossible ou partielle depuis 34 passages consécutifs : HTTP Error 401: Authorization Required.
-
-Action : Ouvrir l'exemple, vérifier si le domaine a changé sa structure ou exige une connexion, puis transmettre la nouvelle rubrique nationale si elle existe.
-
-Lien direct : [https://www.haute-saone.gouv.fr/Demarches/Associations/Declarer-une-association-cultuelle](https://www.haute-saone.gouv.fr/Demarches/Associations/Declarer-une-association-cultuelle)
-
-## 15. Référentiel — maine-et-loire.gouv.fr — à vérifier
-
-1 adresse(s) du référentiel maine-et-loire.gouv.fr présentent un blocage persistant. Exemple : Lecture impossible ou partielle depuis 35 passages consécutifs : Remote end closed connection without response.
-
-Action : Ouvrir l'exemple, vérifier si le domaine a changé sa structure ou exige une connexion, puis transmettre la nouvelle rubrique nationale si elle existe.
-
-Lien direct : [https://www.maine-et-loire.gouv.fr/Actions-de-l-Etat/Jeunesse.-sports-et-vie-associative/Vie-associative](https://www.maine-et-loire.gouv.fr/Actions-de-l-Etat/Jeunesse.-sports-et-vie-associative/Vie-associative)
-
-## 16. Référentiel — marne.gouv.fr — à vérifier
-
-1 adresse(s) du référentiel marne.gouv.fr présentent un blocage persistant. Exemple : Lecture impossible ou partielle depuis 35 passages consécutifs : Remote end closed connection without response.
-
-Action : Ouvrir l'exemple, vérifier si le domaine a changé sa structure ou exige une connexion, puis transmettre la nouvelle rubrique nationale si elle existe.
-
-Lien direct : [https://www.marne.gouv.fr/Demarches/Associations/Formalites-relatives-aux-associations2](https://www.marne.gouv.fr/Demarches/Associations/Formalites-relatives-aux-associations2)
-
-## 17. Référentiel — pyrenees-orientales.gouv.fr — à vérifier
-
-1 adresse(s) du référentiel pyrenees-orientales.gouv.fr présentent un blocage persistant. Exemple : Lecture impossible ou partielle depuis 35 passages consécutifs : Remote end closed connection without response.
-
-Action : Ouvrir l'exemple, vérifier si le domaine a changé sa structure ou exige une connexion, puis transmettre la nouvelle rubrique nationale si elle existe.
-
-Lien direct : [https://www.pyrenees-orientales.gouv.fr/Demarches/Association](https://www.pyrenees-orientales.gouv.fr/Demarches/Association)
-
-## 18. Référentiel — somme.gouv.fr — à vérifier
-
-1 adresse(s) du référentiel somme.gouv.fr présentent un blocage persistant. Exemple : Lecture impossible ou partielle depuis 3 passages consécutifs : Remote end closed connection without response.
-
-Action : Ouvrir l'exemple, vérifier si le domaine a changé sa structure ou exige une connexion, puis transmettre la nouvelle rubrique nationale si elle existe.
-
-Lien direct : [https://www.somme.gouv.fr/](https://www.somme.gouv.fr/)
-
-## 19. Référentiel — tarn-et-garonne.gouv.fr — à vérifier
-
-1 adresse(s) du référentiel tarn-et-garonne.gouv.fr présentent un blocage persistant. Exemple : Lecture impossible ou partielle depuis 3 passages consécutifs : Remote end closed connection without response.
-
-Action : Ouvrir l'exemple, vérifier si le domaine a changé sa structure ou exige une connexion, puis transmettre la nouvelle rubrique nationale si elle existe.
-
-Lien direct : [https://www.tarn-et-garonne.gouv.fr/Demarches/Association](https://www.tarn-et-garonne.gouv.fr/Demarches/Association)
-
-## 20. Référentiel — tarn.gouv.fr — à vérifier
-
-1 adresse(s) du référentiel tarn.gouv.fr présentent un blocage persistant. Exemple : Lecture impossible ou partielle depuis 6 passages consécutifs : Remote end closed connection without response.
-
-Action : Ouvrir l'exemple, vérifier si le domaine a changé sa structure ou exige une connexion, puis transmettre la nouvelle rubrique nationale si elle existe.
-
-Lien direct : [https://www.tarn.gouv.fr/Demarches/Vos-autres-demarches-administratives-en-prefecture/Associations](https://www.tarn.gouv.fr/Demarches/Vos-autres-demarches-administratives-en-prefecture/Associations)
-
-## 21. Référentiel — territoire-de-belfort.gouv.fr — à vérifier
-
-1 adresse(s) du référentiel territoire-de-belfort.gouv.fr présentent un blocage persistant. Exemple : Lecture impossible ou partielle depuis 6 passages consécutifs : Remote end closed connection without response.
-
-Action : Ouvrir l'exemple, vérifier si le domaine a changé sa structure ou exige une connexion, puis transmettre la nouvelle rubrique nationale si elle existe.
-
-Lien direct : [https://www.territoire-de-belfort.gouv.fr/Demarches/Associations](https://www.territoire-de-belfort.gouv.fr/Demarches/Associations)
-
-## 22. Référentiel — val-de-marne.gouv.fr — à vérifier
-
-1 adresse(s) du référentiel val-de-marne.gouv.fr présentent un blocage persistant. Exemple : Lecture impossible ou partielle depuis 6 passages consécutifs : Remote end closed connection without response.
-
-Action : Ouvrir l'exemple, vérifier si le domaine a changé sa structure ou exige une connexion, puis transmettre la nouvelle rubrique nationale si elle existe.
-
-Lien direct : [https://www.val-de-marne.gouv.fr/Vos-demarches/Associations/Le-greffe-des-associations](https://www.val-de-marne.gouv.fr/Vos-demarches/Associations/Le-greffe-des-associations)
-
-## 23. Référentiel — var.gouv.fr — à vérifier
-
-1 adresse(s) du référentiel var.gouv.fr présentent un blocage persistant. Exemple : Lecture impossible ou partielle depuis 7 passages consécutifs : Remote end closed connection without response.
-
-Action : Ouvrir l'exemple, vérifier si le domaine a changé sa structure ou exige une connexion, puis transmettre la nouvelle rubrique nationale si elle existe.
-
-Lien direct : [https://www.var.gouv.fr/Demarches/Association-loi-1901-Demarches/Associations-loi-1901-et-demarches](https://www.var.gouv.fr/Demarches/Association-loi-1901-Demarches/Associations-loi-1901-et-demarches)
-
-## 24. Référentiel — vaucluse.gouv.fr — à vérifier
-
-1 adresse(s) du référentiel vaucluse.gouv.fr présentent un blocage persistant. Exemple : Lecture impossible ou partielle depuis 6 passages consécutifs : Remote end closed connection without response.
-
-Action : Ouvrir l'exemple, vérifier si le domaine a changé sa structure ou exige une connexion, puis transmettre la nouvelle rubrique nationale si elle existe.
-
-Lien direct : [https://www.vaucluse.gouv.fr/](https://www.vaucluse.gouv.fr/)
-
-## 25. Référentiel — vendee.gouv.fr — à vérifier
-
-1 adresse(s) du référentiel vendee.gouv.fr présentent un blocage persistant. Exemple : Lecture impossible ou partielle depuis 6 passages consécutifs : Remote end closed connection without response.
-
-Action : Ouvrir l'exemple, vérifier si le domaine a changé sa structure ou exige une connexion, puis transmettre la nouvelle rubrique nationale si elle existe.
-
-Lien direct : [https://www.vendee.gouv.fr/Demarches/Associations](https://www.vendee.gouv.fr/Demarches/Associations)
-
-## 26. Référentiel — vienne.gouv.fr — à vérifier
-
-1 adresse(s) du référentiel vienne.gouv.fr présentent un blocage persistant. Exemple : Lecture impossible ou partielle depuis 7 passages consécutifs : Remote end closed connection without response.
-
-Action : Ouvrir l'exemple, vérifier si le domaine a changé sa structure ou exige une connexion, puis transmettre la nouvelle rubrique nationale si elle existe.
-
-Lien direct : [https://www.vienne.gouv.fr/Demarches/Creer-ou-modifier-une-association](https://www.vienne.gouv.fr/Demarches/Creer-ou-modifier-une-association)
-
-## 27. Référentiel — vosges.gouv.fr — à vérifier
-
-1 adresse(s) du référentiel vosges.gouv.fr présentent un blocage persistant. Exemple : Lecture impossible ou partielle depuis 35 passages consécutifs : Remote end closed connection without response.
-
-Action : Ouvrir l'exemple, vérifier si le domaine a changé sa structure ou exige une connexion, puis transmettre la nouvelle rubrique nationale si elle existe.
-
-Lien direct : [https://www.vosges.gouv.fr/Demarches/Associations](https://www.vosges.gouv.fr/Demarches/Associations)
-
-## 28. Référentiel — yonne.gouv.fr — à vérifier
-
-1 adresse(s) du référentiel yonne.gouv.fr présentent un blocage persistant. Exemple : Lecture impossible ou partielle depuis 35 passages consécutifs : Remote end closed connection without response.
-
-Action : Ouvrir l'exemple, vérifier si le domaine a changé sa structure ou exige une connexion, puis transmettre la nouvelle rubrique nationale si elle existe.
-
-Lien direct : [https://www.yonne.gouv.fr/Demarches/Toutes-les-demarches-pour-les-associations](https://www.yonne.gouv.fr/Demarches/Toutes-les-demarches-pour-les-associations)
