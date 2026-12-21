@@ -1,51 +1,131 @@
 # Interventions requises
 
-Contrôle : **2026-12-20T21:35:08.828413+01:00** (Europe/Paris).
+Contrôle : **2026-12-21T03:10:34.432891+01:00** (Europe/Paris).
 
-## 1. Avoventes - Tribunal de Saint-Etienne — à vérifier
+## 1. Site Internet — urgente
 
-Aucune annonce détectée depuis 19 passages consécutifs alors que cette source en fournissait.
+La page surveillée n'existe plus (HTTP 404).
+
+Action : Ouvrir le lien, retrouver la nouvelle rubrique de ventes et transmettre sa nouvelle adresse.
+
+Lien direct : [http://annuaire.avocatline.com/cabinet-avocats/userprofile/GRAFMEYER%20BAUDRIER](http://annuaire.avocatline.com/cabinet-avocats/userprofile/GRAFMEYER%20BAUDRIER)
+
+## 2. Site Internet — urgente
+
+La page surveillée n'existe plus (HTTP 404).
+
+Action : Ouvrir le lien, retrouver la nouvelle rubrique de ventes et transmettre sa nouvelle adresse.
+
+Lien direct : [http://avocats-tartanson.chez-alice.fr/fenc.htm](http://avocats-tartanson.chez-alice.fr/fenc.htm)
+
+## 3. Site Internet — urgente
+
+Le nom de domaine ne répond plus.
+
+Action : Vérifier si le site a changé d'adresse et transmettre le nouveau lien.
+
+Lien direct : [http://faivre-avocat.com/index.php](http://faivre-avocat.com/index.php)
+
+## 4. Site Internet — urgente
+
+La page surveillée n'existe plus (HTTP 404).
+
+Action : Ouvrir le lien, retrouver la nouvelle rubrique de ventes et transmettre sa nouvelle adresse.
+
+Lien direct : [http://www.avocats-rvf.fr/](http://www.avocats-rvf.fr/)
+
+## 5. Site Internet — urgente
+
+Le nom de domaine ne répond plus.
+
+Action : Vérifier si le site a changé d'adresse et transmettre le nouveau lien.
+
+Lien direct : [http://www.brummetassocies.com/](http://www.brummetassocies.com/)
+
+## 6. Site Internet — urgente
+
+Le nom de domaine ne répond plus.
+
+Action : Vérifier si le site a changé d'adresse et transmettre le nouveau lien.
+
+Lien direct : [http://www.cbml-avocats.fr](http://www.cbml-avocats.fr)
+
+## 7. Site Internet — urgente
+
+Le nom de domaine ne répond plus.
+
+Action : Vérifier si le site a changé d'adresse et transmettre le nouveau lien.
+
+Lien direct : [http://www.cuvreau-dauga.com/](http://www.cuvreau-dauga.com/)
+
+## 8. Site Internet — urgente
+
+Le nom de domaine ne répond plus.
+
+Action : Vérifier si le site a changé d'adresse et transmettre le nouveau lien.
+
+Lien direct : [http://www.defosdurau-cambriel-rembliere.com/](http://www.defosdurau-cambriel-rembliere.com/)
+
+## 9. Site Internet — urgente
+
+Le nom de domaine ne répond plus.
+
+Action : Vérifier si le site a changé d'adresse et transmettre le nouveau lien.
+
+Lien direct : [http://www.jpportet.fr/](http://www.jpportet.fr/)
+
+## 10. Site Internet — urgente
+
+Le nom de domaine ne répond plus.
+
+Action : Vérifier si le site a changé d'adresse et transmettre le nouveau lien.
+
+Lien direct : [http://www.toullec-avocats.com](http://www.toullec-avocats.com)
+
+## 11. Avoventes - Tribunal de Saint-Etienne — à vérifier
+
+Aucune annonce détectée depuis 20 passages consécutifs alors que cette source en fournissait.
 
 Action : Ouvrir la page et vérifier si la rubrique a changé ou si elle ne publie simplement aucune vente.
 
 Lien direct : [https://avoventes.fr/recherche?display=liste&order=asc&prix_max=&prix_min=&sort=prix&tgis%5B%5D=133](https://avoventes.fr/recherche?display=liste&order=asc&prix_max=&prix_min=&sort=prix&tgis%5B%5D=133)
 
-## 2. Enchères Publiques - immobilier — à vérifier
+## 12. Enchères Publiques - immobilier — à vérifier
 
-Accès refusé ou différé depuis 299 passages consécutifs.
+Accès refusé ou différé depuis 300 passages consécutifs.
 
 Action : Ouvrir le lien dans le navigateur, accepter les éventuels cookies ou confirmer si une connexion est requise.
 
 Lien direct : [https://encheres-publiques.com/fr/ventes/immobilier](https://encheres-publiques.com/fr/ventes/immobilier)
 
-## 3. Patrick Barret et Associés — ventes judiciaires — à vérifier
+## 13. Patrick Barret et Associés — ventes judiciaires — à vérifier
 
-Lecture impossible ou partielle depuis 299 passages consécutifs : <urlopen error timed out>.
+Lecture impossible ou partielle depuis 300 passages consécutifs : <urlopen error timed out>.
 
 Action : Ouvrir le lien et confirmer s'il fonctionne normalement dans le navigateur.
 
 Lien direct : [https://www.barret-associes.fr/ventes-aux-encheres/nos-ventes.htm](https://www.barret-associes.fr/ventes-aux-encheres/nos-ventes.htm)
 
-## 4. Petites Affiches - enchères immobilières — à vérifier
+## 14. Petites Affiches - enchères immobilières — à vérifier
 
-Accès refusé ou différé depuis 299 passages consécutifs.
+Accès refusé ou différé depuis 300 passages consécutifs.
 
 Action : Ouvrir le lien dans le navigateur, accepter les éventuels cookies ou confirmer si une connexion est requise.
 
 Lien direct : [https://www.petitesaffiches.fr/encheres-immobilieres/](https://www.petitesaffiches.fr/encheres-immobilieres/)
 
-## 5. Référentiel — encheres-publiques.com — à vérifier
+## 15. Référentiel — encheres-publiques.com — à vérifier
 
-9 adresse(s) du référentiel encheres-publiques.com présentent un blocage persistant. Exemple : Accès refusé ou différé depuis 185 passages consécutifs.
+9 adresse(s) du référentiel encheres-publiques.com présentent un blocage persistant. Exemple : Accès refusé ou différé depuis 186 passages consécutifs.
 
 Action : Ouvrir l'exemple, vérifier si le domaine a changé sa structure ou exige une connexion, puis transmettre la nouvelle rubrique nationale si elle existe.
 
 Lien direct : [https://encheres-publiques.com/profils/immobilier/avocat/bordeaux-33](https://encheres-publiques.com/profils/immobilier/avocat/bordeaux-33)
 
-## 6. Référentiel — lannuaire.service-public.gouv.fr — à vérifier
+## 16. Site Internet — à vérifier
 
-1 adresse(s) du référentiel lannuaire.service-public.gouv.fr présentent un blocage persistant. Exemple : Aucune annonce détectée depuis 8 passages consécutifs alors que cette source en fournissait.
+Lecture impossible ou partielle depuis 54 passages consécutifs : HTTP Error 400: Bad Request.
 
-Action : Ouvrir l'exemple, vérifier si le domaine a changé sa structure ou exige une connexion, puis transmettre la nouvelle rubrique nationale si elle existe.
+Action : Ouvrir le lien et confirmer s'il fonctionne normalement dans le navigateur.
 
-Lien direct : [https://lannuaire.service-public.gouv.fr/auvergne-rhone-alpes/isere/aa6b313c-a467-42d7-8cda-1a1c118a5969](https://lannuaire.service-public.gouv.fr/auvergne-rhone-alpes/isere/aa6b313c-a467-42d7-8cda-1a1c118a5969)
+Lien direct : [http://www.bismuthassocies.com](http://www.bismuthassocies.com)
